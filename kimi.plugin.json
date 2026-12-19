@@ -1,0 +1,43 @@
+{
+  "name": "kling-ai-cn",
+  "version": "1.0.0",
+  "description": "可灵 AI（klingai.com 国内站）Kimi Code 官方插件：支持可灵 4.5 Preview（480p 草案极速预览转 1080p 成片）、可灵 4.0、图片 4.0、可灵 Audio 1.0、动作控制与主体库复用，基于 OAuth 2.1 Streamable HTTP MCP（https://klingai.com/mcp/plugin）。",
+  "keywords": [
+    "kling",
+    "kling-ai-cn",
+    "klingai",
+    "kling-4.5",
+    "video-generation",
+    "image-generation",
+    "audio-generation",
+    "mcp"
+  ],
+  "author": {
+    "name": "KLING AI Pte Ltd",
+    "url": "https://klingai.com/"
+  },
+  "homepage": "https://klingai.com/app/mcp/guide",
+  "license": "MIT",
+  "skills": "./skills/",
+  "mcpServers": {
+    "kling-ai-cn": {
+      "url": "https://klingai.com/mcp/plugin"
+    }
+  },
+  "interface": {
+    "displayName": "可灵 AI (国内站)",
+    "shortDescription": "可灵 4.5 Preview 视频、图像、音频与主体创作官方 MCP 插件",
+    "longDescription": "可灵 AI（klingai.com 国内站）Kimi Code 官方插件：支持可灵 4.5 Preview（480p 草案极速预览转 1080p 成片）、可灵 4.0、图片 4.0、可灵 Audio 1.0、动作控制与主体库复用，基于 OAuth 2.1 Streamable HTTP MCP（https://klingai.com/mcp/plugin）。",
+    "developerName": "KLING AI Pte Ltd",
+    "websiteURL": "https://klingai.com/",
+    "defaultLocale": "zh-CN",
+    "locales": "./locales/",
+    "mcpOverrides": {
+      "kling-ai-cn": {
+        "displayName": "可灵 AI (国内站) Remote MCP",
+        "description": "可灵 4.5 Preview 视频、图像、音频与主体创作官方 MCP 插件",
+        "iconUrl": "https://raw.githubusercontent.com/klingai-tech/claude-plugin-cn/main/.claude-plugin/icon.png"
+      }
+    }
+  }
+}

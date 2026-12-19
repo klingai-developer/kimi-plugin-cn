@@ -1,0 +1,10 @@
+{
+  "displayName": "可灵 AI (国内站)",
+  "shortDescription": "可灵 4.5 Preview 视频、图像、音频与主体创作官方 MCP 插件",
+  "mcpOverrides": {
+    "kling-ai-cn": {
+      "displayName": "可灵 AI 国内站 MCP",
+      "description": "OAuth 2.1 Streamable HTTP 官方接入 (https://klingai.com/mcp/plugin)"
+    }
+  }
+}

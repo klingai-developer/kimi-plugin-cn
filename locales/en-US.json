@@ -1,0 +1,10 @@
+{
+  "displayName": "Kling AI (China Mainland)",
+  "shortDescription": "Official China Mainland Kling 4.5 Preview video, image, audio & Elements MCP plugin",
+  "mcpOverrides": {
+    "kling-ai-cn": {
+      "displayName": "Kling AI China Remote MCP",
+      "description": "OAuth 2.1 Streamable HTTP MCP endpoint (https://klingai.com/mcp/plugin)"
+    }
+  }
+}
